@@ -1,0 +1,25 @@
+# Interface graphique et core
+tkinter>=0.0.0                  # Interface graphique (généralement inclus avec Python)
+Pillow>=10.0.0                  # Manipulation d'images pour l'interface
+pygame>=2.5.0                   # Sons et effets audio
+
+# Discord
+discord.py>=2.3.0               # API Discord principale
+py-cord>=2.4.0                  # Alternative Discord (backup)
+
+# APIs IA
+openai>=1.0.0                   # Client OpenRouter/OpenAI
+huggingface_hub>=0.20.0         # API HuggingFace
+requests>=2.31.0                # Requêtes HTTP
+aiohttp>=3.8.0                  # Requêtes asynchrones
+
+# Utilitaires
+python-dotenv>=1.0.0            # Gestion des variables d'environnement
+colorama>=0.4.6                 # Couleurs dans la console
+asyncio>=3.4.3                  # Programmation asynchrone (inclus avec Python)
+
+# Sérialisation
+json5>=1.0.0                    # JSON étendu
+pyyaml>=6.0                     # Support YAML
+
+
