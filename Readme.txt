@@ -31,3 +31,4 @@ Active le mode développer sur Discord et fait un click droit sur un utilisateur
 
 Si tu lance le panel directement il y'aura une erreur, car tu dois ajouté un mp3 qui se lancera quand tu lanceras le panel, comment faire ? Met un mp3 dans le fichier et nomme le "startup".
 
+Bon je reviens d'une très longue pause, les scripts sont outdated mais fonctionnent toujours !
